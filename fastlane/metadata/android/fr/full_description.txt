@@ -9,6 +9,7 @@ Navigateurs de Mozilla ou basés sur Firefox :
 
 Navigateurs plus performants que Google Chrome :
 - Cromite
+- Kromite
 - Chromium
 - Navigateur DuckDuckGo
 - Ungoogled Chromium

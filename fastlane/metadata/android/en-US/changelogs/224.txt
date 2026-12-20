@@ -1,0 +1,3 @@
+Version 86.4.0 (224)
+- Add Kromite (privacy-focused Cromite fork, arm64, Android 10+)
+- Minimum Android version is now 6.0 (API 23)

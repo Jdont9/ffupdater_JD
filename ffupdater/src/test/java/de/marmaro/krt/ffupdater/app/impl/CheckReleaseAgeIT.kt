@@ -50,6 +50,7 @@ class CheckReleaseAgeIT {
             TestData(FirefoxNightly, 7),
             TestData(FirefoxRelease, 60),
             TestData(Iceraven, 60),
+            TestData(Kromite, 60),
             TestData(Orbot, 60, "17.3.2-RC-1-tor-0.4.8.12"),
             TestData(TorBrowserAlpha, 60),
             TestData(TorBrowser, 60),

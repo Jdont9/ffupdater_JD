@@ -15,6 +15,7 @@ import de.marmaro.krt.ffupdater.app.impl.FirefoxRelease
 import de.marmaro.krt.ffupdater.app.impl.Iceraven
 import de.marmaro.krt.ffupdater.app.impl.JDAudiobook
 import de.marmaro.krt.ffupdater.app.impl.Ironfox
+import de.marmaro.krt.ffupdater.app.impl.Kromite
 import de.marmaro.krt.ffupdater.app.impl.Orbot
 import de.marmaro.krt.ffupdater.app.impl.TorBrowser
 import de.marmaro.krt.ffupdater.app.impl.TorBrowserAlpha
@@ -38,6 +39,7 @@ enum class App {
     ICERAVEN,
     IRONFOX,
     JD_AUDIOBOOK,
+    KROMITE,
     ORBOT,
     TOR_BROWSER,
     TOR_BROWSER_ALPHA,
@@ -61,6 +63,7 @@ enum class App {
             ICERAVEN -> Iceraven
             IRONFOX -> Ironfox
             JD_AUDIOBOOK -> JDAudiobook
+            KROMITE -> Kromite
             ORBOT -> Orbot
             TOR_BROWSER -> TorBrowser
             TOR_BROWSER_ALPHA -> TorBrowserAlpha

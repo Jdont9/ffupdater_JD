@@ -1,0 +1,3 @@
+Version 86.4.0 (224)
+- Ajout de Kromite (fork de Cromite axé sur la vie privée, arm64, Android 10+)
+- La version minimale d'Android est maintenant 6.0 (API 23)

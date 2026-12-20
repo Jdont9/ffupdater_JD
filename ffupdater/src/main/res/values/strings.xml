@@ -261,6 +261,9 @@
     <string name="cromite__title">Cromite</string>
     <string name="cromite__description">Cromite is a Chromium fork based on Bromite with built-in support for ad blocking and an eye for privacy.</string>
     <string name="cromite__warning">- Cromite uses the technical foundation of Google Chrome and thus indirectly supports the monopoly position of the Chromium render engine.</string>
+    <string name="kromite__title">Kromite</string>
+    <string name="kromite__description">Kromite is a privacy-focused Chromium fork based on Cromite, with built-in ad blocking, DuckDuckGo as the default search engine and stricter privacy defaults. It installs next to Cromite as a separate app. Android arm64 only, Android 10 or newer.</string>
+    <string name="kromite__warning">- Kromite uses the technical foundation of Google Chrome and thus indirectly supports the monopoly position of the Chromium render engine.\n- By default Kromite deletes history, cache, saved passwords and form data at each startup: export your passwords first if you need them.\n- Kromite sometimes publishes several builds with the same version number. JDupdater compares the release date with the date of your last install, so it still offers every newer build.</string>
 
     <string name="ungoogled_chromium__title">Ungoogled Chromium</string>
     <string name="ungoogled_chromium__description">Ungoogled Chromium is Chromium without any dependency on Google web services, with extra tweaks for privacy, control and transparency (most of them must be enabled manually). Browser only; builds for ARM 32-bit and 64-bit, Android 10 or newer.</string>

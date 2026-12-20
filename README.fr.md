@@ -22,6 +22,7 @@ Logiciels de Mozilla ou basés sur Firefox :
 Navigateurs qui valent mieux que Google Chrome :
 
 - [Cromite](https://github.com/uazo/cromite)
+- [Kromite](https://github.com/askanen/kromite) (fork de Cromite aux réglages de confidentialité plus stricts ; arm64, Android 10+)
 - [Chromium](https://www.chromium.org/chromium-projects/)
 - [DuckDuckGo Browser](https://github.com/duckduckgo/Android)
 - [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium-android) (Chromium sans services

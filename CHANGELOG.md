@@ -6,6 +6,25 @@ This file only covers changes made in this personal fork since it diverged from
 [Tobi823/ffupdater](https://github.com/Tobi823/ffupdater) (originally forked at upstream version 81.0.0 / 179).
 For the upstream project's own history, see its repository.
 
+## 86.4.0 (224)
+**Added**
+- **Kromite** (`org.askanen.kromite`, [askanen/kromite](https://github.com/askanen/kromite), a Cromite fork) is now
+  listed in the "Better than Google Chrome" category, with its own icon. The latest version is read from that
+  repository's GitHub Releases (tag `vX.Y.Z.W-<commit>`, asset `arm64_ChromePublic.apk`, pre-releases ignored),
+  and the downloaded APK is only installed if it is signed with the Kromite certificate (SHA-256
+  `2fdb406b...0a0af6`). Requires Android 10 or newer; only an arm64-v8a build exists. Kromite is a separate app and
+  installs next to Cromite.
+- Kromite sometimes publishes several builds with the same version number (e.g. `159.0.8154.59`). To still offer
+  every new build, the release publish date is compared with the time Kromite was last installed or updated: a
+  release published after that is offered as an update, whatever the version number.
+- The app package is declared in the manifest's `<queries>` so installed copies are detected on Android 11+.
+- French and English texts (title, description, warnings) for the new app.
+
+**Changed**
+- Minimum Android version raised from 5.0 (API 21) to 6.0 (API 23), required by AppCompat 1.8 and Material 1.14.
+- CI: the release signing steps are skipped when the keystore secrets are empty (Dependabot pull requests), so
+  those builds no longer fail.
+
 ## 86.3.0 (223)
 **Added**
 - New setting **Settings > Foreground > "Show the maintainer's other apps"** (off by default). The maintainer's own

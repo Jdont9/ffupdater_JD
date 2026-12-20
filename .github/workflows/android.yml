@@ -32,6 +32,10 @@ jobs:
       # SHA-256 fingerprint of the signing certificate. It must be the same as FFUpdater.signatureHash
       # (and dev/signatures/apk_signature.txt), otherwise JDupdater could not update itself anymore.
       EXPECTED_CERT_SHA256: 27c12c604f2b778b8fb2f1e6aefa81f1625a80d87a0fd553c3375e541e5804c3
+      # Secrets are empty for Dependabot PRs: the signing steps are skipped in that case (see the 'if' below).
+      KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+      KEYSTORE_ALIAS: ${{ secrets.KEYSTORE_ALIAS }}
+      KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
     steps:
       - name: Checkout the code
         uses: actions/checkout@v7
@@ -44,10 +48,7 @@ jobs:
         run: ./gradlew clean assembleRelease
       - name: Sign the release APK
         id: sign
-        env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_ALIAS: ${{ secrets.KEYSTORE_ALIAS }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        if: ${{ env.KEYSTORE_BASE64 != '' }}
         run: |
           set -euo pipefail
           # use the newest build tools that are preinstalled on the runner
@@ -80,6 +81,7 @@ jobs:
           fi
           echo "release_apk=$OUTPUT" >> "$GITHUB_OUTPUT"
       - name: Upload signed release APK
+        if: ${{ env.KEYSTORE_BASE64 != '' }}
         uses: actions/upload-artifact@v7
         with:
           name: JDupdater-release-apk-signed

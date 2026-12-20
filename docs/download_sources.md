@@ -6,6 +6,7 @@ The apps are downloaded from these locations:
   Nightly): <https://api.github.com/repos/brave/brave-browser/releases/latest>
 - Bromite, Bromite SystemWebView: <https://api.github.com/repos/bromite/bromite/releases/latest>
 - Cromite: <https://api.github.com/repos/uazo/cromite/releases/latest>
+- Kromite: <https://api.github.com/repos/askanen/kromite/releases/latest>
 - Chromium: <https://storage.googleapis.com/chromium-browser-snapshots/index.html?prefix=Android%2F>
 - Ungoogled Chromium: <https://api.github.com/repos/ungoogled-software/ungoogled-chromium-android/releases/latest>
 - DuckDuckGo Browser: <https://api.github.com/repos/duckduckgo/Android/releases/latest>

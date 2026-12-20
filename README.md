@@ -26,6 +26,7 @@ Software from Mozilla or based on Firefox:
 Browser which are better than Google Chrome:
 
 - [Cromite](https://github.com/uazo/cromite)
+- [Kromite](https://github.com/askanen/kromite) (Cromite fork with stricter privacy defaults; arm64, Android 10+)
 - [Chromium](https://www.chromium.org/chromium-projects/)
 - [DuckDuckGo Browser](https://github.com/duckduckgo/Android)
 - [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium-android) (Chromium without Google

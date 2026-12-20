@@ -9,6 +9,7 @@ Browsers from Mozilla or based on Firefox:
 
 Browsers which are better than Google Chrome:
 - Cromite
+- Kromite
 - Chromium
 - DuckDuckGo Browser
 - Ungoogled Chromium
