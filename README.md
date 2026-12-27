@@ -19,6 +19,7 @@ Software from Mozilla or based on Firefox:
   ([GitHub Repository](https://github.com/mozilla-mobile/firefox-android))
 - [Firefox Klar](https://play.google.com/store/apps/details?id=org.mozilla.klar)
 - [Iceraven](https://github.com/fork-maintainers/iceraven-browser)
+- [Waterfox](https://github.com/BrowserWorks/waterfox-android)
 - [Tor Browser](https://www.torproject.org/download),
   [Tor Browser Alpha](https://www.torproject.org/download/alpha/)
 - [WebLibre](https://github.com/FaFre/WebLibre) (built on Mozilla's Gecko engine, not a Firefox fork)

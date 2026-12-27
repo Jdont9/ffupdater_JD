@@ -4,6 +4,7 @@ Browsers from Mozilla or based on Firefox:
 - Fennec F-Droid
 - Firefox Browser, Firefox for Android Beta, Firefox Nightly, Firefox Klar
 - Iceraven
+- Waterfox
 - Tor Browser, Tor Browser Alpha
 - WebLibre
 
