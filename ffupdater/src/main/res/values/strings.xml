@@ -308,4 +308,6 @@
     <string name="ironfox__description">Privacy and security-oriented Firefox-based web browser for Android.</string>
     <string name="waterfox__description">Waterfox is an open-source web browser. It is intended to be ethical and user-centric, and it is a fork of Firefox. Waterfox is available for Windows, macOS, Linux and Android.</string>
     <string name="waterfox__title">Waterfox</string>
+    <string name="titanium__title">Titanium Browser</string>
+    <string name="titanium__description">A secure and fully open-source, Chromium-based web browser with support for extensions, based on Vanadium by GrapheneOS.</string>
 </resources>

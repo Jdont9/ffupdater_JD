@@ -15,6 +15,7 @@ Browsers which are better than Google Chrome:
 - DuckDuckGo Browser
 - Ungoogled Chromium
 - Vanadium (GrapheneOS's hardened Chromium; a single standalone APK, no separate library needed)
+- Titanium Browser
 
 Other applications:
 - Orbot

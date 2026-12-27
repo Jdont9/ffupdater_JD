@@ -58,6 +58,7 @@ class CheckReleaseAgeIT {
             TestData(TrichromeLibrary, null),
             TestData(Vanadium, null),
             TestData(WebLibre, 60),
+            TestData(Titanium, 60),
         )
 
         @AfterAll

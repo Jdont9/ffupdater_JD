@@ -22,6 +22,7 @@ import de.marmaro.krt.ffupdater.app.impl.TorBrowserAlpha
 import de.marmaro.krt.ffupdater.app.impl.TrichromeLibrary
 import de.marmaro.krt.ffupdater.app.impl.UngoogledChromium
 import de.marmaro.krt.ffupdater.app.impl.Vanadium
+import de.marmaro.krt.ffupdater.app.impl.Titanium
 import de.marmaro.krt.ffupdater.app.impl.Waterfox
 import de.marmaro.krt.ffupdater.app.impl.WebLibre
 
@@ -47,6 +48,7 @@ enum class App {
     TRICHROME_LIBRARY, // must keep a lower ordinal than VANADIUM: installationChronology installs it first
     UNGOOGLED_CHROMIUM,
     VANADIUM,
+    TITANIUM,
     WATERFOX,
     WEBLIBRE;
 
@@ -72,6 +74,7 @@ enum class App {
             TRICHROME_LIBRARY -> TrichromeLibrary
             UNGOOGLED_CHROMIUM -> UngoogledChromium
             VANADIUM -> Vanadium
+            TITANIUM -> Titanium
             WATERFOX -> Waterfox
             WEBLIBRE -> WebLibre
         }
