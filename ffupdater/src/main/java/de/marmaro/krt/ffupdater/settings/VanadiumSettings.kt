@@ -24,7 +24,7 @@ object VanadiumSettings {
         preferences = sharedPreferences
     }
 
-    const val DEFAULT_BRANCH = "17"
+    const val DEFAULT_BRANCH = "17-qpr2"
     const val DEFAULT_PREBUILT_PATH = "arm64"
 
     /**

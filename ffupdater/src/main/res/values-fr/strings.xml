@@ -183,7 +183,7 @@
     <string name="settings__background__update_check__when_device_idle__title">Vérifier les mises à jour seulement si l\'appareil est inactif</string>
     <string name="settings__network_category__title">Réseau</string>
     <string name="settings__vanadium_category__title">Vanadium</string>
-    <string name="vanadium__android_branch__default">17</string>
+    <string name="vanadium__android_branch__default">17-qpr2</string>
     <string name="vanadium__legacy_trichrome_mode__title">Mode Trichrome historique</string>
     <string name="vanadium__legacy_trichrome_mode__summary">Désactivé (par défaut) : télécharge le seul VanadiumBrowser.apk. Activé : utilise l\'ancienne organisation, TrichromeChrome.apk plus la bibliothèque partagée TrichromeLibrary.apk (installée en premier). À n\'activer que si le nouveau fichier n\'existe pas sur votre branche.</string>
     <string name="vanadium__android_branch__title">Branche GrapheneOS</string>
@@ -300,4 +300,8 @@
     <string name="update_all_activity__installation_successful">Installation de \'%1$s\' réussie. Empreinte du certificat : %2$s</string>
     <string name="ironfox__title">IronFox</string>
     <string name="ironfox__description">Navigateur web pour Android basé sur Firefox, axé sur la confidentialité et la sécurité.</string>
+    <string name="waterfox__title">Waterfox</string>
+    <string name="waterfox__description">Waterfox est un navigateur web open source, fork de Firefox, qui se veut éthique et centré sur l\'utilisateur. Il est disponible pour Windows, macOS, Linux et Android.</string>
+    <string name="titanium__title">Titanium Browser</string>
+    <string name="titanium__description">Navigateur web sécurisé et entièrement open source, basé sur Chromium et Vanadium de GrapheneOS, avec prise en charge des extensions.</string>
 </resources>

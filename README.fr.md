@@ -15,6 +15,7 @@ Logiciels de Mozilla ou basés sur Firefox :
   ([dépôt GitHub](https://github.com/mozilla-mobile/firefox-android))
 - [Firefox Klar](https://play.google.com/store/apps/details?id=org.mozilla.klar)
 - [Iceraven](https://github.com/fork-maintainers/iceraven-browser)
+- [Waterfox](https://github.com/BrowserWorks/waterfox-android)
 - [Tor Browser](https://www.torproject.org/download),
   [Tor Browser Alpha](https://www.torproject.org/download/alpha/)
 - [WebLibre](https://github.com/FaFre/WebLibre) (construit sur le moteur Gecko de Mozilla, pas un fork de Firefox)
@@ -30,6 +31,7 @@ Navigateurs qui valent mieux que Google Chrome :
 - [Vanadium](https://gitlab.com/grapheneos/platform_external_vanadium) (le Chromium durci de GrapheneOS ;
   désormais un seul `VanadiumBrowser.apk` autonome, sans bibliothèque séparée ; l'ancienne
   organisation Trichrome reste disponible via l'option « Mode Trichrome historique » des réglages avancés de Vanadium)
+- [Titanium Browser](https://github.com/jqssun/android-titanium-browser)
 
 Autres applications :
 
@@ -73,7 +75,7 @@ Certains réglages sont masqués par défaut car la plupart des gens n'en ont ja
   `VanadiumBrowser.apk`. Activez-le pour utiliser l'ancienne organisation (`TrichromeChrome.apk` plus la
   bibliothèque partagée `TrichromeLibrary.apk`, installée en premier). Utile uniquement si une branche fournit
   encore les anciens fichiers.
-- **Branche GrapheneOS** (par défaut `17`) : la branche de
+- **Branche GrapheneOS** (par défaut `17-qpr2`) : la branche de
   [grapheneos/platform_external_vanadium](https://gitlab.com/grapheneos/platform_external_vanadium) depuis
   laquelle Vanadium est téléchargé. GrapheneOS ouvre une nouvelle branche à chaque nouvelle version d'Android
   (ex. `17`, `16-qpr2`) : changez-la ici quand elle évolue.

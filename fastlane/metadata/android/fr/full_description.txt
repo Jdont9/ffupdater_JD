@@ -4,6 +4,7 @@ Navigateurs de Mozilla ou basés sur Firefox :
 - Fennec F-Droid
 - Firefox Browser, Firefox pour Android Beta, Firefox Nightly, Firefox Klar
 - Iceraven
+- Waterfox
 - Tor Browser, Tor Browser Alpha
 - WebLibre
 
@@ -14,6 +15,7 @@ Navigateurs plus performants que Google Chrome :
 - Navigateur DuckDuckGo
 - Ungoogled Chromium
 - Vanadium (le Chromium durci de GrapheneOS ; un seul APK autonome, aucune bibliothèque séparée requise)
+- Titanium Browser
 
 Autres applications :
 - Orbot

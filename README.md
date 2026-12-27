@@ -74,7 +74,7 @@ Some settings are hidden by default because most people never need them. They on
 - **Legacy Trichrome mode** (off by default): by default JDupdater downloads the single `VanadiumBrowser.apk`.
   Turn this on to use the old layout instead (`TrichromeChrome.apk` plus the `TrichromeLibrary.apk` shared
   library, installed first). Only useful if a branch still ships the old files.
-- **GrapheneOS branch** (default `17`): the branch of
+- **GrapheneOS branch** (default `17-qpr2`): the branch of
   [grapheneos/platform_external_vanadium](https://gitlab.com/grapheneos/platform_external_vanadium) Vanadium is
   downloaded from. GrapheneOS opens a new branch for every new Android release (e.g. `17`, `16-qpr2`), so change
   it here when it moves on.

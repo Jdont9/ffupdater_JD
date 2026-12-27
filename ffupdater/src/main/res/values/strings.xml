@@ -204,7 +204,7 @@
     <string name="settings__network_category__title">Network</string>
 
     <string name="settings__vanadium_category__title">Vanadium</string>
-    <string name="vanadium__android_branch__default">17</string>
+    <string name="vanadium__android_branch__default">17-qpr2</string>
     <string name="vanadium__legacy_trichrome_mode__title">Legacy Trichrome mode</string>
     <string name="vanadium__legacy_trichrome_mode__summary">Off (default): download the single VanadiumBrowser.apk. On: use the old layout instead, TrichromeChrome.apk plus the TrichromeLibrary.apk shared library (installed first). Only enable this if the new file is not available on your branch.</string>
     <string name="vanadium__android_branch__title">GrapheneOS branch</string>

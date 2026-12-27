@@ -6,6 +6,24 @@ Ce fichier ne couvre que les changements faits dans ce fork personnel depuis sa 
 [Tobi823/ffupdater](https://github.com/Tobi823/ffupdater) (fork créé à partir de la version amont 81.0.0 / 179).
 Pour l'historique du projet amont, consultez son dépôt.
 
+## Non publié
+**Modifications**
+- Vanadium : la branche GrapheneOS par défaut (réglages avancés Vanadium) est maintenant `17-qpr2` au lieu de
+  `17`. Une valeur déjà enregistrée sur l'appareil est conservée.
+
+## 86.4.1 (225)
+**Ajouts**
+- **Waterfox** (`net.waterfox.android.release`,
+  [BrowserWorks/waterfox-android](https://github.com/BrowserWorks/waterfox-android)) est maintenant proposé avec
+  les navigateurs basés sur Firefox. Lu depuis les GitHub Releases (pré-versions ignorées). Nécessite Android 8 ou
+  plus récent ; arm64, arm32 et x86_64.
+- **Titanium Browser** (`io.github.jqssun.helium`,
+  [jqssun/android-titanium-browser](https://github.com/jqssun/android-titanium-browser)), un navigateur basé sur
+  Chromium avec prise en charge des extensions, est maintenant proposé parmi les navigateurs axés sur la vie privée
+  et la sécurité. Lu depuis les GitHub Releases (pré-versions ignorées). Nécessite Android 10 ou plus récent ;
+  arm64 et arm32.
+- Textes français et anglais pour les deux navigateurs.
+
 ## 86.4.0 (224)
 **Ajouts**
 - **Kromite** (`org.askanen.kromite`, [askanen/kromite](https://github.com/askanen/kromite), un fork de Cromite)
